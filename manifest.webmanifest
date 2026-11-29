@@ -1,0 +1,16 @@
+{
+  "name": "Ôn tập Triết học Mác - Lênin",
+  "short_name": "Ôn Triết",
+  "description": "Ngân hàng 600 câu trắc nghiệm và lý thuyết trọng tâm Triết học Mác - Lênin (BAS 123), lưu tiến độ cục bộ.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#b3261e",
+  "lang": "vi",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}

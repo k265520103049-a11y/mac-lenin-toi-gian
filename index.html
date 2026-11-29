@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ôn tập Triết học Mác - Lênin</title>
+  <meta name="description" content="Ôn trắc nghiệm Triết học Mác - Lênin (BAS 123) - ngân hàng 600 câu theo chương, lý thuyết trọng tâm, thi thử thang điểm 10 và lưu tiến độ cục bộ.">
+  <meta name="theme-color" content="#b3261e">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-head">
+      <a class="brand" href="#" id="brand"><img src="logo.png" alt="Logo Triết ML" class="brand-logo"><span>Ôn Triết Mác - Lênin</span></a>
+      <button class="btn ghost icon topbar-settings-mobile" id="navSettingsMobile" type="button" title="Cài đặt &amp; Sao lưu" aria-label="Cài đặt">⚙</button>
+    </div>
+    <nav class="nav" id="mainNav" aria-label="Điều hướng chính">
+      <button class="btn ghost active" id="navHome" type="button" aria-current="page">Trang chủ</button>
+      <button class="btn ghost" id="navBrowse" type="button">Tra cứu</button>
+      <button class="btn ghost" id="navTheory" type="button">Ôn lý thuyết</button>
+      <button class="btn ghost" id="navStats" type="button">Thống kê</button>
+      <button class="btn ghost" id="navWrong" type="button">Câu sai <span class="badge" id="wrongCount">0</span></button>
+      <button class="btn ghost icon topbar-settings-desktop" id="navSettings" type="button" title="Cài đặt &amp; Sao lưu" aria-label="Cài đặt">⚙</button>
+    </nav>
+  </header>
+
+  <main id="app" class="container" aria-live="polite">
+    <section class="card boot-card" role="status">Đang tải nội dung ôn tập…</section>
+  </main>
+
+  <footer class="footer">
+    <div>Ngân hàng câu hỏi: học phần Triết học Mác - Lênin (BAS 123), 600 câu · Dữ liệu ôn tập được lưu cục bộ trên trình duyệt của bạn.</div>
+  </footer>
+
+  <!-- Toast thông báo xếp chồng -->
+  <div class="toast-stack" id="toastStack" aria-live="polite" aria-atomic="false"></div>
+
+  <!-- Hộp thoại xác nhận chuẩn giao diện -->
+  <div class="confirm-overlay" id="confirmOverlay" hidden>
+    <section class="confirm-dialog" id="confirmDialog" role="alertdialog" aria-modal="true" aria-labelledby="confirmTitle" aria-describedby="confirmDesc">
+      <div class="confirm-icon" id="confirmIcon" aria-hidden="true">⚠️</div>
+      <h3 class="confirm-title" id="confirmTitle">Xác nhận thao tác</h3>
+      <p class="confirm-desc" id="confirmDesc">Bạn có chắc chắn muốn tiếp tục không?</p>
+      <div class="confirm-actions">
+        <button class="btn" id="confirmCancel" type="button">Huỷ bỏ</button>
+        <button class="btn primary" id="confirmOk" type="button">Xác nhận</button>
+      </div>
+    </section>
+  </div>
+
+  <script src="questions.js"></script>
+  <script src="theory.js"></script>
+  <script src="explain.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,5 +1,5 @@
 /* Service worker: ưu tiên mạng (luôn lấy bản mới nhất), mất mạng thì dùng bản đã lưu cục bộ. */
-var CACHE = 'mln-ontap-local-v1';
+var CACHE = 'mln-ontap-toi-gian-v1';
 var FILES = [
   './',
   'index.html',
@@ -27,7 +27,7 @@ self.addEventListener('install', function (e) {
 self.addEventListener('activate', function (e) {
   e.waitUntil(
     caches.keys().then(function (ks) {
-      return Promise.all(ks.filter(function (k) { return k !== CACHE; }).map(function (k) { return caches.delete(k); }));
+      return Promise.all(ks.filter(function (k) { return k !== CACHE && (k.indexOf('mln-ontap-toi-gian-') === 0 || k.indexOf('mln-ontap-local-') === 0); }).map(function (k) { return caches.delete(k); }));
     }).then(function () { return self.clients.claim(); })
   );
 });

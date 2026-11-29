@@ -14,7 +14,7 @@
 
   var LETTERS = ['A', 'B', 'C', 'D'];
   var MIX_SIZE = 40;
-  var STORE_KEY = 'mln-ontap-v1';
+  var STORE_KEY = 'mln-ontap-toi-gian-v1';
 
   var CHAPTERS = {
     1: {
@@ -502,7 +502,7 @@
   /* ---------- Cài đặt & Sao lưu / Khôi phục JSON ---------- */
   function exportBackup() {
     var payload = {
-      app: 'triet-ml-bas123-local',
+      app: 'triet-ml-bas123-toi-gian',
       version: 1,
       exportedAt: new Date().toISOString(),
       data: store
@@ -511,7 +511,7 @@
     var url = URL.createObjectURL(blob);
     var a = document.createElement('a');
     a.href = url;
-    a.download = 'triet-ml-backup-' + dateKey(0) + '.json';
+    a.download = 'triet-ml-toi-gian-backup-' + dateKey(0) + '.json';
     document.body.appendChild(a);
     a.click();
     document.body.removeChild(a);
